@@ -19,7 +19,7 @@
 ```java
 public class UtilityClass {
     // 기본 생성자가 만들어지는 것을 막는다 (인스턴스화 방지용)
-    private UtilityClass {		// 명시적 생성자가 private이니 클래스 바깥에서 접근할 수 없다
+    private UtilityClass() {		// 명시적 생성자가 private이니 클래스 바깥에서 접근할 수 없다
         throw new AssertionError();	// 실수 방지
     }
 }
