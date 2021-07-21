@@ -1,1 +1,24 @@
-Welcome to the effective-java wiki!
+# [Book Review 🎨] effective-java wiki
+
+이펙티브 자바 3/E
+
+> Study with [Book Lounge](https://github.com/team-tancheon/book-lounge)
+
+### Item Index :mailbox:
+
+- ##### 1 week
+
+  - [1](https://github.com/KOO-YS/effective-java/wiki/item-1)
+  - [2](https://github.com/KOO-YS/effective-java/wiki/item-2)
+  - [3](https://github.com/KOO-YS/effective-java/wiki/item-3)
+  - [4](https://github.com/KOO-YS/effective-java/wiki/item-4)
+  - [5](https://github.com/KOO-YS/effective-java/wiki/item-5)
+
+- ##### 2 week
+
+  - [6](https://github.com/KOO-YS/effective-java/wiki/item-6)
+  - [7](https://github.com/KOO-YS/effective-java/wiki/item-7)
+  - [8](https://github.com/KOO-YS/effective-java/wiki/item-8)
+  - [9](https://github.com/KOO-YS/effective-java/wiki/item-9)
+
+  
