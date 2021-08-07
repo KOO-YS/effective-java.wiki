@@ -28,3 +28,11 @@
   - [12](https://github.com/KOO-YS/effective-java/wiki/item-12)
   - [13](https://github.com/KOO-YS/effective-java/wiki/item-13)
 
+- ##### 4 week
+
+  - [14](https://github.com/KOO-YS/effective-java/wiki/item-14)
+  - [15](https://github.com/KOO-YS/effective-java/wiki/item-15)
+  - [16](https://github.com/KOO-YS/effective-java/wiki/item-16)
+  - [17](https://github.com/KOO-YS/effective-java/wiki/item-17)
+  - [18](https://github.com/KOO-YS/effective-java/wiki/item-18)
+
