@@ -60,3 +60,13 @@ public class Text {
 }
 ```
 
+- `applyStyles()` 메소드에 EnumSet 인스턴스를 건네는 클라이언트 코드
+
+  ```java
+  text.applyStyles(EnumSet.of(Style.BOLD, Style.ITALIC));
+  ```
+
+- ###### WHY? `applyStyles()` 메소드는 EnumSet\<Style>이 아닌 Set\<Style>을 받을까?
+
+  - 모든 클라이언트가 EnumSet을 건넬것이라고 확신있는 가정이 되더라도, 이왕이면 인터페이스로 받는 게 좋은 습관
+  - 특이한 클라이언트가 다른 Set 구현체를 넘기더라도 처리할 수 있다
