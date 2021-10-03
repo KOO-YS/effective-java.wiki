@@ -82,4 +82,18 @@ try (Stream<String> words = new Scanner(file).tokens()) {
       .collect(toList());	// Collectors의 toList()
   ```
 
-  
+<br>
+
+
+
+> 너무 뜬금없는 수집기 나열에 할말을 잃엇슴니다
+
+<br>
+
+
+
+#### 결론 
+
+- 스트림 파이프라인 프로그래밍의 핵심은 부작용 없는 함수 객체에 있다
+- 종단 연산 중 forEach는 스트림이 수행한 계산 결과를 보고할 때만 이용해야 한다 -> 계산에 이용 X
+- 스트림의 올바른 사용에는 수집기를 알아두면 좋다
