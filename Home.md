@@ -93,3 +93,11 @@
   - [54](https://github.com/KOO-YS/effective-java/wiki/item-54)
   - [55](https://github.com/KOO-YS/effective-java/wiki/item-55)
   - [56](https://github.com/KOO-YS/effective-java/wiki/item-56)
+
+- ##### 12 week
+
+  - [57](https://github.com/KOO-YS/effective-java/wiki/item-57)
+  - [58](https://github.com/KOO-YS/effective-java/wiki/item-58)
+  - [59](https://github.com/KOO-YS/effective-java/wiki/item-59)
+  - [60](https://github.com/KOO-YS/effective-java/wiki/item-60)
+  - [61](https://github.com/KOO-YS/effective-java/wiki/item-61)
